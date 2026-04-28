@@ -1,0 +1,217 @@
+:root {
+    --Blue: #2f4f6f;
+    --LightBlue: #6fa3c8;
+    --Black: rgb(0, 0, 0);
+    --White: #f9fcff;
+    --Navy: #112641;
+    --Gray: #dce3ea;
+    --Red: #ff0000;
+}
+
+header, main, footer {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body {
+    font-family: 'Playfair', Georgia, serif;
+    background: var(--LightBlue);
+    color: var(--Black);
+    line-height: 1.6;
+    font-size: 1.25rem;
+}
+
+header {
+    background: var(--LightBlue);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 a{
+    text-decoration: none;
+    color: var(--White);
+    font-size: 2.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;  
+}
+
+nav a {
+    margin-left: 2rem;
+    text-decoration: none;
+    color: var(--White);
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+nav a.current {
+    border-bottom: 2px solid var(--White);
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a:hover,
+nav a:focus, 
+nav a:active {
+    color: var(--Navy);
+    border-bottom: 2px solid var(--Navy);
+}
+
+h2 {
+    color: var(--White);
+    text-align: center;
+    margin: 3rem 0;
+    margin-bottom: 1rem;
+}
+
+.content-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.content-group img {
+    width: 50%;
+    height: auto;
+    display: block;
+}
+
+.content-group .text {
+    max-width: 60ch;
+    margin: 0 auto;
+    text-align: left;
+}
+
+h3 {
+    color: var(--White);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.content-group.contact {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 3rem;
+    margin: 3rem auto;
+    width: 900px;
+}
+
+.content-group.contact .image {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.content-group.contact .image img {
+    width: 100%;
+    display: block;
+}
+
+.content-group.contact .image .intro {
+    background: none;
+    color: var(--White);
+    padding: 0;
+    margin-bottom: 1rem;
+}
+
+.content-group.contact .form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6rem;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+    margin-bottom: 3rem;
+    padding: 1rem;
+    border: 1px solid var(--Gray);
+    border-radius: 4px;
+    width: 290px;
+}
+
+input:focus,
+textarea:focus {
+    border: 2px solid var(--Blue);
+}
+
+input:focus:invalid,
+textarea:focus:invalid {
+    border: 2px solid var(--Red);
+}
+
+button {
+    background: var(--Navy);
+    color: var(--White);
+    border: none;
+    padding: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+button:hover {
+    background: var(--Blue);
+}
+
+button:focus {
+    border: 2px solid var(--White);
+}
+
+fieldset {
+    display: flex;
+    gap: 2rem;
+    border: 2px solid var(--Black);
+    padding: 0.75rem 1.25rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    background: var(--LightBlue);
+    border-radius: 6px;
+    align-items: center;
+    width: fit-content;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 0.5rem;
+}
+
+footer {
+    background: var(--LightBlue);
+    border-top: 1px solid var(--Navy);
+    margin-top: 2rem;
+    padding: 2rem 1rem;
+    text-align: center;
+    color: var(--White);
+}
